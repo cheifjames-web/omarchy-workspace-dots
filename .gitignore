@@ -1,0 +1,7 @@
+.codex-runs/
+build/
+dist/
+*.tar
+*.tar.gz
+*.tgz
+*.zip
