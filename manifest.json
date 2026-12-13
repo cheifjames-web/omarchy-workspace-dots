@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "james.workspace-dots",
   "name": "Workspace Dots",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "James",
   "description": "Workspace numbers with up to eight dots showing open windows per workspace.",
   "kinds": [

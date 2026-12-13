@@ -1,0 +1,11 @@
+{
+  "duplicate.tooltip": "Workspace Dots and the built-in workspace widget are both on the bar. Click to choose.",
+  "duplicate.question": "Keep Workspace Dots here and remove the built-in workspace numbers from the bar?",
+  "duplicate.confirm": "Keep Workspace Dots",
+  "duplicate.cancel": "Cancel",
+  "windows": {
+    "one": "Workspace %1: %2 window",
+    "other": "Workspace %1: %2 windows"
+  },
+  "overflow": "Workspace %1: %2 windows (showing 8 dots)"
+}
