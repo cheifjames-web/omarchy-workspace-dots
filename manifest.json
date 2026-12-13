@@ -4,7 +4,7 @@
   "name": "Workspace Dots",
   "version": "1.0.1",
   "author": "James",
-  "description": "Workspace numbers with up to eight dots showing open windows per workspace.",
+  "description": "See how many windows are open on each workspace. One dot per window, up to eight. Hover for the exact count or click a number to switch.",
   "kinds": [
     "bar-widget"
   ],
@@ -13,12 +13,13 @@
   },
   "barWidget": {
     "displayName": "Workspace Dots",
-    "description": "Workspace numbers and window count dots for the bar.",
+    "description": "Numbered workspaces with window counts, a highlighted active workspace and click-to-switch navigation.",
     "category": "Compositor",
     "defaultSection": "left",
     "allowMultiple": false
   },
   "omarchy": {
     "clonedFrom": "omarchy.workspaces"
-  }
+  },
+  "license": "MIT"
 }
